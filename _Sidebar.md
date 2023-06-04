@@ -10,4 +10,7 @@
 **Domínio**
 * [Diagrama](https://github.com/milenatteixeira/Sistema-de-Judocas/wiki/Diagrama-de-Dom%C3%ADnio)
 
+**Requisitos**
+* [Especificação de Requisitos](https://github.com/milenatteixeira/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos)
+
 **Testes**
