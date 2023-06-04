@@ -14,3 +14,4 @@
 * [Especificação de Requisitos](https://github.com/milenatteixeira/Sistema-de-Judocas/wiki/Especifica%C3%A7%C3%A3o-de-Requisitos)
 
 **Testes**
+* [Caso de Uso](https://github.com/milenatteixeira/Sistema-de-Judocas/wiki/Testes-de-Caso-de-Uso)
